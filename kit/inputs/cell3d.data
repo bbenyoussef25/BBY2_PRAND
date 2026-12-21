@@ -1,0 +1,25 @@
+0.99999		! conf:% of cellular array coverage to reach confluence.
+.false.		! mask: true for cylindrical grid, false for parallelepiped.
+sparse		! shape: can be single, sparse, cylder, stripe, or empcyl.
+5		! cir: radius of cylinder
+1		! st_height: length of cylinder=(end_height+1)-st_height=npz.
+8		! end_height: length of cylinder=(end_height+1)-st_height=npz.
+210		! ncells: TOTAL number of seed cells (sparse), divided among the ranks (balanced); 210 = 0.01% of 128^3.
+10		! nwait: number of time steps before cell changes direction.
+5		! nwait0: # of time steps in stationary state before cell ,, .
+1		! fac: speed factor.
+0.64		! his1: 64% of cells have division time between 12 & 18 hours.
+0.32		! his2: 32% of cells have division time between 18 & 24 hours.
+0.04		! his3: 4% of cells have division time between 24 & 30 hours.
+0.0		! awg7:	average weight factor for growth.
+0.0		! aw7: average weight factor for motion.
+1.0		! awg(1): growth probability to a free eastern site.
+1.0		! awg(2): growth probability to a free northern site.
+1.0		! awg(3): growth probability to a free western site.
+1.0		! awg(4): growth probability to a free southern site.
+1.0		! awg(5): growth probability to a free site above.
+1.0		! awg(6): growth probability to a free site below.
+.true.		! motion: Is motion of cells to be simulated?
+flat		! surface: can be flat (must be used when masking), tori, p_2D, or p_1D.
+x 		! onedim: which one dimension has periodic boundaries.
+yz		! twodim: which two dimensions have periodic boundaries.

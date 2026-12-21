@@ -1,0 +1,4 @@
+big_g2_p1.txt:        MRG32k3a, 1 interleaved stream(s) -- all tests passed
+big_g2_p64.txt:        MRG32k3a, 64 interleaved stream(s) -- all tests passed
+big_g3_p1.txt:        Philox4x32-10, 1 interleaved stream(s) -- all tests passed
+big_g3_p64.txt:        Philox4x32-10, 64 interleaved stream(s) -- all tests passed

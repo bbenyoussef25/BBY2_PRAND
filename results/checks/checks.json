@@ -1,0 +1,976 @@
+{
+ "A_serial_vs_mpi_P1": [
+  {
+   "gen": "mrg",
+   "cfg": "cylz",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mrg",
+   "cfg": "cylz",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mrg",
+   "cfg": "slabx",
+   "dur": "full",
+   "state_equal": false,
+   "front_equal": false,
+   "front11_equal": false
+  },
+  {
+   "gen": "mrg",
+   "cfg": "slabx",
+   "dur": "part",
+   "state_equal": false,
+   "front_equal": false,
+   "front11_equal": false
+  },
+  {
+   "gen": "mrg",
+   "cfg": "move06",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mrg",
+   "cfg": "move06",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mrg",
+   "cfg": "stat06",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mrg",
+   "cfg": "stat06",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mrg",
+   "cfg": "entry06",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mrg",
+   "cfg": "entry06",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "philox",
+   "cfg": "cylz",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "philox",
+   "cfg": "cylz",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "philox",
+   "cfg": "slabx",
+   "dur": "full",
+   "state_equal": false,
+   "front_equal": false,
+   "front11_equal": false
+  },
+  {
+   "gen": "philox",
+   "cfg": "slabx",
+   "dur": "part",
+   "state_equal": false,
+   "front_equal": false,
+   "front11_equal": false
+  },
+  {
+   "gen": "philox",
+   "cfg": "move06",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "philox",
+   "cfg": "move06",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "philox",
+   "cfg": "stat06",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "philox",
+   "cfg": "stat06",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "philox",
+   "cfg": "entry06",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "philox",
+   "cfg": "entry06",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "cylz",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "cylz",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "slabx",
+   "dur": "full",
+   "state_equal": false,
+   "front_equal": false,
+   "front11_equal": false
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "slabx",
+   "dur": "part",
+   "state_equal": false,
+   "front_equal": false,
+   "front11_equal": false
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "move06",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "move06",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "stat06",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "stat06",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "entry06",
+   "dur": "full",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "entry06",
+   "dur": "part",
+   "state_equal": true,
+   "front_equal": false,
+   "front11_equal": true
+  }
+ ],
+ "B_replay": [
+  {
+   "mode": "alt",
+   "P": 2,
+   "cfg": "cylz",
+   "state_equal": true,
+   "front_equal": true
+  },
+  {
+   "mode": "alt",
+   "P": 2,
+   "cfg": "move06",
+   "state_equal": true,
+   "front_equal": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "cylz",
+   "state_equal": true,
+   "front_equal": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "move06",
+   "state_equal": true,
+   "front_equal": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "cylz",
+   "state_equal": true,
+   "front_equal": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "move06",
+   "state_equal": true,
+   "front_equal": true
+  },
+  {
+   "mode": "split",
+   "P": 2,
+   "cfg": "cylz",
+   "state_equal": true,
+   "front_equal": true
+  },
+  {
+   "mode": "split",
+   "P": 2,
+   "cfg": "move06",
+   "state_equal": true,
+   "front_equal": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "cylz",
+   "state_equal": true,
+   "front_equal": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "move06",
+   "state_equal": true,
+   "front_equal": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "cylz",
+   "state_equal": true,
+   "front_equal": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "move06",
+   "state_equal": true,
+   "front_equal": true
+  }
+ ],
+ "C_per_step": [
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "cylz",
+   "stream": 1,
+   "steps": 515,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "cylz",
+   "stream": 2,
+   "steps": 492,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "cylz",
+   "stream": 3,
+   "steps": 516,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "cylz",
+   "stream": 4,
+   "steps": 509,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "cylz",
+   "stream": 5,
+   "steps": 523,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "slabx",
+   "stream": 1,
+   "steps": 675,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "slabx",
+   "stream": 2,
+   "steps": 672,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "slabx",
+   "stream": 3,
+   "steps": 674,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "slabx",
+   "stream": 4,
+   "steps": 670,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "slabx",
+   "stream": 5,
+   "steps": 666,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "move06",
+   "stream": 1,
+   "steps": 1070,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "move06",
+   "stream": 2,
+   "steps": 1085,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "move06",
+   "stream": 3,
+   "steps": 1043,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "move06",
+   "stream": 4,
+   "steps": 1119,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 8,
+   "cfg": "move06",
+   "stream": 5,
+   "steps": 1094,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "cylz",
+   "stream": 1,
+   "steps": 507,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "cylz",
+   "stream": 2,
+   "steps": 512,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "cylz",
+   "stream": 3,
+   "steps": 518,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "cylz",
+   "stream": 4,
+   "steps": 497,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "cylz",
+   "stream": 5,
+   "steps": 502,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "slabx",
+   "stream": 1,
+   "steps": 669,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "slabx",
+   "stream": 2,
+   "steps": 663,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "slabx",
+   "stream": 3,
+   "steps": 678,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "slabx",
+   "stream": 4,
+   "steps": 680,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "slabx",
+   "stream": 5,
+   "steps": 696,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "move06",
+   "stream": 1,
+   "steps": 1064,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "move06",
+   "stream": 2,
+   "steps": 1118,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "move06",
+   "stream": 3,
+   "steps": 1093,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "move06",
+   "stream": 4,
+   "steps": 1091,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "split",
+   "P": 4,
+   "cfg": "move06",
+   "stream": 5,
+   "steps": 1045,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "cylz",
+   "stream": 1,
+   "steps": 501,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "cylz",
+   "stream": 2,
+   "steps": 508,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "cylz",
+   "stream": 3,
+   "steps": 511,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "cylz",
+   "stream": 4,
+   "steps": 499,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "cylz",
+   "stream": 5,
+   "steps": 517,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "slabx",
+   "stream": 1,
+   "steps": 723,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "slabx",
+   "stream": 2,
+   "steps": 646,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "slabx",
+   "stream": 3,
+   "steps": 673,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "slabx",
+   "stream": 4,
+   "steps": 677,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "slabx",
+   "stream": 5,
+   "steps": 666,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "move06",
+   "stream": 1,
+   "steps": 1073,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "move06",
+   "stream": 2,
+   "steps": 1102,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "move06",
+   "stream": 3,
+   "steps": 1044,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "move06",
+   "stream": 4,
+   "steps": 1079,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 8,
+   "cfg": "move06",
+   "stream": 5,
+   "steps": 1081,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "cylz",
+   "stream": 1,
+   "steps": 515,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "cylz",
+   "stream": 2,
+   "steps": 501,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "cylz",
+   "stream": 3,
+   "steps": 518,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "cylz",
+   "stream": 4,
+   "steps": 539,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "cylz",
+   "stream": 5,
+   "steps": 523,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "slabx",
+   "stream": 1,
+   "steps": 675,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "slabx",
+   "stream": 2,
+   "steps": 687,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "slabx",
+   "stream": 3,
+   "steps": 653,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "slabx",
+   "stream": 4,
+   "steps": 685,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "slabx",
+   "stream": 5,
+   "steps": 671,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "move06",
+   "stream": 1,
+   "steps": 1097,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "move06",
+   "stream": 2,
+   "steps": 1082,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "move06",
+   "stream": 3,
+   "steps": 1069,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "move06",
+   "stream": 4,
+   "steps": 1051,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  },
+  {
+   "mode": "alt",
+   "P": 4,
+   "cfg": "move06",
+   "stream": 5,
+   "steps": 1084,
+   "mismatches": 0,
+   "invalid": 0,
+   "final_conserved": true
+  }
+ ],
+ "A2_planar_default_axis": [
+  {
+   "gen": "mrg",
+   "cfg": "slab_default_axis",
+   "dur": "full",
+   "state_equal": true,
+   "front11_equal": true
+  },
+  {
+   "gen": "mrg",
+   "cfg": "slab_default_axis",
+   "dur": "part",
+   "state_equal": true,
+   "front11_equal": true
+  },
+  {
+   "gen": "philox",
+   "cfg": "slab_default_axis",
+   "dur": "full",
+   "state_equal": true,
+   "front11_equal": true
+  },
+  {
+   "gen": "philox",
+   "cfg": "slab_default_axis",
+   "dur": "part",
+   "state_equal": true,
+   "front11_equal": true
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "slab_default_axis",
+   "dur": "full",
+   "state_equal": true,
+   "front11_equal": true
+  },
+  {
+   "gen": "mlcg",
+   "cfg": "slab_default_axis",
+   "dur": "part",
+   "state_equal": true,
+   "front11_equal": true
+  }
+ ]
+}

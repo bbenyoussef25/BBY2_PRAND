@@ -1,0 +1,47 @@
+--- a/kit/src/main3d.f
++++ b/kit/src/main3d.f
+@@ -71,6 +71,9 @@
+       parameter (a = 62089911, m = 2147483647)
+ c
+       integer   myid, nprocs, ierr, stat(MPI_STATUS_SIZE)
++      integer*4 isnap
++      real*4    thrs(5)
++      data thrs /0.0, 0.25, 0.50, 0.75, 0.99/
+       integer   root, mypred, mysucc, req(4)
+       integer   ztype, statuses(MPI_STATUS_SIZE,4)
+       integer   disp(npy), blocklen(npy)
+@@ -310,6 +313,8 @@
+       iter = 0
+       d_ay = 0.0
+       full = .false.
++      isnap = 2
++      call gsnap(x,npx,npy,npz,0,myid,iter,d_ay,tot_cover)
+ c     
+ c     We then map the slabs to nodes using the natural ordering:
+ c     we assume a virtual node topology of a linear array along the
+@@ -501,6 +506,14 @@
+             tot_cover = float(cell_count)/float(ntot*nprocs)
+          end if
+ c     
++         if (isnap.le.5) then
++            if (tot_cover.ge.thrs(isnap)) then
++               call gsnap(x,npx,npy,npz,isnap-1,myid,iter,d_ay,
++     >              tot_cover)
++               isnap = isnap + 1
++            end if
++         end if
++c
+ c     If 99% < confluence >= 1.0 is reached, then stop the simulation 
+ c     and exit the main while loop.
+ c
+--- a/kit/src/Makefile
++++ b/kit/src/Makefile
+@@ -15,7 +15,7 @@
+ 
+ OBJS = philox_c.o ca_streams.o prng_streams.o rng_arms.o main3d.o data3d.o crl3d.o scramble3d.o \
+        stay3d.o moveft3d.o movdir3d.o growft3d.o spr3d.o ecl3d.o \
+-       power_mod.o xchg.o
++       power_mod.o xchg.o gsnap.o
+ 
+ product: $(OBJS)
+ 	$(FC) -mcmodel=medium -o $@ $(OBJS)

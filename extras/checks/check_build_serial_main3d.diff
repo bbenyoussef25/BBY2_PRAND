@@ -1,0 +1,14 @@
+--- a/serial/main3d.f
++++ b/serial/main3d.f
+@@ -1279,6 +1279,11 @@
+       end if
+       write(6,'(a,f10.4)') ' R = draws / sites = ', dble(icrng)/
+      >     dble(npx*npy*npz)
++c     (v26 check build) final lattice, for state hashes
++      open(unit=77,file='lattice_0000.bin',access='stream',
++     >     form='unformatted',status='replace')
++      write(77) x
++      close(77)
+       write(6,*) 'Time steps: ', iter, '   days: ', d_ay
+ c
+ c     Obtain the CPU time of the program (in milliseconds):

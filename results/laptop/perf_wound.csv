@@ -1,0 +1,15 @@
+run,wall_s,exchange_s,barrier_wait_s,elapsed_s
+perf/wound_scaling/alt_P2,877.976,325.225,0.035,880.1
+perf/wound_scaling/alt_P4,522.864,226.746,2.569,524.1
+perf/wound_scaling/alt_P5,471.142,233.835,7.022,472.1
+perf/wound_scaling/alt_P8,442.417,220.503,14.121,444.1
+perf/wound_scaling/split_P1,1062.186,0.42,0.0,1064.1
+perf/wound_scaling/split_P2,576.237,17.408,0.034,578.1
+perf/wound_scaling/split_P4,372.934,79.392,3.994,374.0
+perf/wound_scaling/split_P5,332.435,90.437,5.655,334.0
+perf/wound_scaling/split_P8,303.192,83.969,8.187,304.0
+farm/task_farm/s1,1212.961,0.477,0.001,1214.1
+farm/task_farm/s2,1220.444,0.457,0.001,1222.1
+farm/task_farm/s3,1217.62,0.442,0.001,1218.1
+farm/task_farm/s4,1218.61,0.441,0.001,1220.1
+farm/task_farm/s5,948.313,0.376,0.001,950.1

@@ -1,0 +1,64 @@
+--- a/kit/src_wound/main3d.f
++++ b/kit/src_wound/main3d.f
+@@ -81,6 +81,8 @@
+       common /xcoll/ ncoll
+       double precision t0,t1,tc0,tcomm,twait
+       integer*8 ndivs,nseeds,cons(2),consg(2)
++      integer*8 ck(3),ckg(3),nbl,nckst,nckbad,nckinv
++      character*24 cfn
+       common /p4cons/ ndivs,nseeds
+ c
+       common /list1/ ncells,nwait0,nwait
+@@ -362,6 +364,9 @@
+ c     seeding, ghost layers, sites of the original wound
+ c
+       ndivs = 0
++      nckst = 0
++      nckbad = 0
++      nckinv = 0
+       nseeds = 0
+       call ecl3d(x,y,incr,npx,npy,npz,part,kofs)
+       call faceex(x,npx,npy,npz)
+@@ -594,6 +599,27 @@
+             if ((cover .gt. conf) .and. (cover .le. 1.0)) full = .true.
+             if (iter .ge. maxsteps) full = .true.
+          end if
++c     (v26 check build) per-step conservation and state validity
++         nbl = 0
++         do l=1,npz
++            do k=1,npy
++               do j=1,npx
++                  if (x(j,k,l).ne.0 .and. x(j,k,l).ne.9999 .and.
++     >                (x(j,k,l).lt.1 .or. x(j,k,l).ge.80000000))
++     >                nbl = nbl + 1
++               end do
++            end do
++         end do
++         ck(1) = nseeds
++         ck(2) = ndivs
++         ck(3) = nbl
++         call MPI_REDUCE(ck,ckg,3,MPI_INTEGER8,MPI_SUM,root,
++     >        MPI_COMM_WORLD,ierr)
++         if (myid.eq.0) then
++            nckst = nckst + 1
++            if (ckg(1)+ckg(2).ne.ncellg) nckbad = nckbad + 1
++            nckinv = nckinv + ckg(3)
++         end if
+          call MPI_BCAST(full,1,MPI_LOGICAL,root,MPI_COMM_WORLD,ierr)
+       end do
+ c
+@@ -626,5 +652,14 @@
+       end if
+       call rng_summary(iter, d_ay, npx, npy, npz*nprocs, t1-t0,
+      >     tcomm, twait)
++c     (v26 check build) final lattice of this slab, for state hashes
++      write(cfn,'(a,i4.4,a)') 'lattice_', myid, '.bin'
++      open(unit=77,file=cfn,access='stream',form='unformatted',
++     >     status='replace')
++      write(77) x(1:npx,1:npy,1:npz)
++      close(77)
++      if (myid.eq.0) write(6,'(a,i8,a,i8,a,i10)')
++     >     ' Per-step check: steps', nckst, '  conservation mismatches',
++     >     nckbad, '  invalid states', nckinv
+       call MPI_FINALIZE(ierr)
+       end

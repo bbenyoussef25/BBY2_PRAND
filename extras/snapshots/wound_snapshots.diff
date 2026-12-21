@@ -1,0 +1,53 @@
+--- a/kit/src_wound/main3d.f
++++ b/kit/src_wound/main3d.f
+@@ -39,6 +39,9 @@
+       real*8    incr(part+1),wgro(part)
+       real*8    aw7,awg(6),awg7,pix
+       logical   motion,mask,movie,full
++      integer*4 isnap,dosnap
++      real*8    thrs(5)
++      data thrs /0.0d0, 0.25d0, 0.5d0, 0.75d0, 0.99d0/
+       character*1 onedim
+       character*2 twodim
+       character*4 surface
+@@ -389,6 +392,7 @@
+ c     main loop
+ c
+       iter = 0
++      isnap = 1
+       full = .false.
+       do while (.not. full)
+          iter = iter+1
+@@ -595,6 +599,21 @@
+             if (iter .ge. maxsteps) full = .true.
+          end if
+          call MPI_BCAST(full,1,MPI_LOGICAL,root,MPI_COMM_WORLD,ierr)
++         dosnap = 0
++         if (myid.eq.root .and. isnap.le.5) then
++            if (fillf.ge.thrs(isnap)) then
++               dosnap = isnap
++               open(unit=94,file='snaps.txt',position='append')
++               write(94,'(i2,1x,i7,1x,f10.4,1x,f9.5)') isnap-1,
++     >              iter,d_ay,fillf
++               close(94)
++            end if
++         end if
++         call MPI_BCAST(dosnap,1,MPI_INTEGER,root,MPI_COMM_WORLD,ierr)
++         if (dosnap.gt.0) then
++            call wsnap(x,npx,npy,npz,dosnap-1,myid)
++            isnap = isnap + 1
++         end if
+       end do
+ c
+       t1 = MPI_WTIME()
+--- a/kit/src_wound/Makefile
++++ b/kit/src_wound/Makefile
+@@ -13,7 +13,7 @@
+ 
+ OBJS = philox_c.o ca_streams.o prng_streams.o rng_mpi.o divdist.o data3d.o \
+        wgeom.o nbr3d.o ecl3d.o stay3d.o moveft3d.o movdir3d.o growft3d.o \
+-       scramble3d.o xchg.o main3d.o
++       scramble3d.o xchg.o wsnap.o main3d.o
+ 
+ product: $(OBJS)
+ 	$(FC) -mcmodel=medium -o $@ $(OBJS)

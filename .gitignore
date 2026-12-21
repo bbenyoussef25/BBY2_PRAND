@@ -1,0 +1,27 @@
+# build products
+*.o
+*.mod
+product
+size.inc
+dtinv.inc
+build.log
+kit/bin/
+stream_layer/test_streams
+testu01/run_battery
+vox2
+figures/vox2
+# run outputs
+kit/results/
+kit/results_smoke/
+figures/out/
+extras/**/eq/
+extras/**/eq2/
+extras/**/eqp/
+extras/**/rg_*/
+extras/**/eq_alt/
+extras/**/eq_split/
+extras/**/runs/
+extras/lattice_size/n*_R*/
+extras/snapshots/full*/
+lattice_*.bin
+__pycache__/

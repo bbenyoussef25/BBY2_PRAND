@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Parallel random-number streams for 3D tissue growth and wound healing simulation"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Ben Youssef"
+    given-names: "Belgacem"
+    email: "bbenyoussef@ksu.edu.sa"
+    affiliation: "Department of Computer Engineering, College of Computer and Information Sciences, King Saud University, Riyadh, Saudi Arabia"
+keywords:
+  - parallel random number generation
+  - counter-based generators
+  - MRG32k3a
+  - Philox4x32-10
+  - MPI
+  - cellular automata
+  - tissue growth
+  - wound healing
+preferred-citation:
+  type: article
+  title: "Parallel Random-Number Streams for Millimeter-Scale Three-Dimensional Tissue Growth Simulation: Jump-Ahead and Counter-Based Generators, Reproducibility, and Statistical Equivalence"
+  authors:
+    - family-names: "Ben Youssef"
+      given-names: "Belgacem"
+  journal: "Electronics"
+  year: 2026
+  status: submitted

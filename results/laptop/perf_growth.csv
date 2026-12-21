@@ -1,0 +1,6 @@
+run,arm,rep,P,nx,ny,nz,steps,wall_max,exch_max,wait_max,wall_mean,exch_mean,wait_mean,elapsed_s
+perf/growth_scaling/P1,philox,0,1,512,512,512,300,146.5464,1.4657,0.0003,146.5464,1.4657,0.0003,148.0
+perf/growth_scaling/P2,philox,0,2,512,512,512,300,116.6976,42.6292,0.0358,116.6937,42.5608,0.0346,118.0
+perf/growth_scaling/P4,philox,0,4,512,512,512,300,73.2391,30.7831,0.4913,73.2302,30.4375,0.2700,74.0
+perf/growth_scaling/P8,philox,0,8,512,512,512,300,62.5107,33.5922,4.2405,62.5017,32.3623,1.7653,64.0
+large/growth800,philox,0,1,800,800,800,1045,5720.8222,13.9320,0.0011,5720.8222,13.9320,0.0011,5724.6

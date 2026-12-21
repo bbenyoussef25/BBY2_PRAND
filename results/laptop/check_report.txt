@@ -1,0 +1,7 @@
+wound P =  1: t50 t90 t99 t99.9 = 1.903 3.396 4.118 4.479  cells conserved  IDENTICAL to the Paper 1 reference
+wound P =  4: t50 t90 t99 t99.9 = 1.896 3.375 4.090 4.479  cells conserved  
+wound P = 10: t50 t90 t99 t99.9 = 1.896 3.382 4.104 4.472  cells conserved  
+wound reference: t50 t90 t99 t99.9 = 1.903 3.396 4.118 4.479
+growth 64^3 MRG32k3a rep 0: confluence 8.7417 days (reference 8.7417) IDENTICAL
+growth 64^3 MRG32k3a rep 1: confluence 8.6917 days (reference 8.6917) IDENTICAL
+growth 64^3 MRG32k3a rep 2: confluence 8.7667 days (reference 8.7667) IDENTICAL
